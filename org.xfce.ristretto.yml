@@ -80,7 +80,6 @@ modules:
       - --auto-features=enabled
       - --buildtype=minsize
       - -Dvala=disabled
-      - -Dstartup-notification=disabled
       - -Dlibgtop=disabled
     sources:
       - type: archive

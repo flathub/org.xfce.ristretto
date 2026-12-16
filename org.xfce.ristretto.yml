@@ -61,8 +61,8 @@ modules:
       - -Dservice-name-prefix=org.xfce.ristretto
     sources:
       - type: archive
-        url: https://archive.xfce.org/src/xfce/xfconf/4.21/xfconf-4.21.2.tar.xz
-        sha256: 99aa4366e909ba7b9f746aba48b610b9e9d2933aeb283c7fa5f37a7c3dc7a3a6
+        url: https://archive.xfce.org/src/xfce/xfconf/4.21/xfconf-4.21.3.tar.xz
+        sha256: 5c318b0d1057cbf686d4d921e4edd3b72c9443f5e86fd8d8f9ca9c25e50f9fcd
         x-checker-data:
           type: anitya
           project-id: 14854
@@ -185,8 +185,8 @@ modules:
       - -Draw-thumbnailer=disabled
     sources:
       - type: archive
-        url: https://archive.xfce.org/src/xfce/tumbler/4.21/tumbler-4.21.1.tar.xz
-        sha256: 0f499f79a2a7ee49726a433584dd8a680d514101b72bd1b003360611ce1dc244
+        url: https://archive.xfce.org/src/xfce/tumbler/4.21/tumbler-4.21.2.tar.xz
+        sha256: bde729f23b80c9e021211978da8fe7628b64a04908ea461b826c234dae428705
         x-checker-data:
           type: anitya
           project-id: 5014

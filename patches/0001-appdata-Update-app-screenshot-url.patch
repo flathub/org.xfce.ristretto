@@ -1,0 +1,25 @@
+From 3b0afe30ee95140167056d1e7848f59c7ccb33f3 Mon Sep 17 00:00:00 2001
+From: =?UTF-8?q?Ga=C3=ABl=20Bonithon?= <gael@xfce.org>
+Date: Wed, 16 Dec 2026 19:58:18 +0100
+Subject: [PATCH] appdata: Update app screenshot url
+
+---
+ org.xfce.ristretto.appdata.xml.in | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/org.xfce.ristretto.appdata.xml.in b/org.xfce.ristretto.appdata.xml.in
+index e9a58c7a..bbe72bd2 100644
+--- a/org.xfce.ristretto.appdata.xml.in
++++ b/org.xfce.ristretto.appdata.xml.in
+@@ -19,7 +19,7 @@
+ 
+   <screenshots>
+     <screenshot type="default">
+-      <image>https://docs.xfce.org/_media/apps/ristretto/view-images.png</image>
++      <image>https://gitlab.xfce.org/apps/ristretto/-/raw/master/build-aux/flatpak/flathub-screenshot.png</image>
+     </screenshot>
+   </screenshots>
+ 
+-- 
+2.56.1
+

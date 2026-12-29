@@ -83,8 +83,8 @@ modules:
       - -Dlibgtop=disabled
     sources:
       - type: archive
-        url: https://archive.xfce.org/src/xfce/libxfce4ui/4.21/libxfce4ui-4.21.11.tar.xz
-        sha256: 5840905d6d6ac08ea0b9f9150278ac909cef9491893636e4c3add4f16f83af7b
+        url: https://archive.xfce.org/src/xfce/libxfce4ui/4.21/libxfce4ui-4.21.12.tar.xz
+        sha256: c9de8a33d336208f565225a67b19ce1d6bfa53acfd37bf3e054a6db402fb097c
         x-checker-data:
           type: anitya
           project-id: 232000
